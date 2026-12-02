@@ -1,0 +1,29 @@
+=== Exp 08b: Stabilized Acoustic Metasurface MMC Extraction ===
+Loading acoustic metasurface image: real_paper.png (detected=bw)
+Grid Resolution: 158x120 | Physical Domain: [0, 1.32] x [0, 1.00]
+  + Added Comp #01 | 2D Gain:  2919 px | Current IoU: 50.65%
+  + Added Comp #02 | 2D Gain:   667 px | Current IoU: 58.29%
+  + Added Comp #03 | 2D Gain:   632 px | Current IoU: 68.03%
+  + Added Comp #04 | 2D Gain:   409 px | Current IoU: 73.68%
+  + Added Comp #05 | 2D Gain:   339 px | Current IoU: 78.39%
+  + Added Comp #06 | 2D Gain:   197 px | Current IoU: 81.85%
+  + Added Comp #07 | 2D Gain:   201 px | Current IoU: 84.89%
+  + Added Comp #08 | 2D Gain:   200 px | Current IoU: 88.91%
+  + Added Comp #09 | 2D Gain:   202 px | Current IoU: 89.16%
+  + Added Comp #10 | 2D Gain:   200 px | Current IoU: 92.81%
+Skipping non-improving proposal (IoU 92.81% -> 91.92%) — stopping at K=10.
+
+Final Result | K=10 Components | Overlap IoU: 93.29% | MSE: 0.02631
+
+Extracted [K x 5] MMC Table (x_c, y_c, a, b, theta_rad):
+[[ 6.730e-01  4.990e-01  4.030e-01  1.310e-01 -1.560e+00]
+ [ 6.710e-01  8.530e-01  3.920e-01  7.100e-02 -0.000e+00]
+ [ 5.090e-01  3.120e-01  2.160e-01  1.060e-01 -1.566e+00]
+ [ 7.130e-01  1.100e-01  4.750e-01  9.000e-03  1.400e-02]
+ [ 8.540e-01  3.110e-01  2.160e-01  8.500e-02 -1.573e+00]
+ [ 1.141e+00  1.810e-01  8.200e-02  8.600e-02 -2.000e-03]
+ [ 2.020e-01  1.810e-01  8.200e-02  8.600e-02 -1.000e-03]
+ [ 1.142e+00  4.620e-01  8.200e-02  6.700e-02 -0.000e+00]
+ [ 1.208e+00  6.120e-01  3.800e-02  1.400e-02 -1.557e+00]
+ [ 2.000e-01  4.620e-01  8.200e-02  6.700e-02 -0.000e+00]]
+Saved figure to: mmc_metasurface_result.png
