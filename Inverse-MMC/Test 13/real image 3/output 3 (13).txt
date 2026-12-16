@@ -1,0 +1,21 @@
+=== Exp 08d: Acoustic Metasurface MMC Extraction (Void-Protected Growth + Unbiased Polish) ===
+Loading acoustic metasurface image: real_paper.png (detected=bw)
+Grid Resolution: 160x120 | Physical Domain: [0, 1.33] x [0, 1.00]
+  + Added Comp #01 | 2D Gain:  5484 px | Current IoU: 49.43%
+  + Added Comp #02 | 2D Gain:  2739 px | Current IoU: 77.51%
+  + Added Comp #03 | 2D Gain:  1005 px | Current IoU: 86.67%
+  + Added Comp #04 | 2D Gain:  1005 px | Current IoU: 95.07%
+  + Added Comp #05 | 2D Gain:   158 px | Current IoU: 95.98%
+  + Added Comp #06 | 2D Gain:   155 px | Current IoU: 96.94%
+Skipping non-improving proposal (IoU 96.94% -> 96.79%) — stopping at K=6.
+
+Final Result | K=6 Components | Overlap IoU: 97.82% | MSE: 0.01459
+
+Extracted [K x 5] MMC Table (x_c, y_c, a, b, theta_rad):
+[[ 6.610e-01  1.980e-01  6.360e-01  1.800e-01  0.000e+00]
+ [ 6.670e-01  5.740e-01  3.040e-01  2.570e-01  0.000e+00]
+ [ 1.220e-01  7.480e-01  2.340e-01  9.600e-02 -1.571e+00]
+ [ 1.206e+00  7.480e-01  2.340e-01  9.000e-02 -1.571e+00]
+ [ 6.670e-01  8.580e-01  7.500e-02  4.700e-02  1.000e-03]
+ [ 1.283e+00  5.000e-01  4.820e-01  1.300e-02 -1.570e+00]]
+Saved figure to: mmc_metasurface_result.png
