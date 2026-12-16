@@ -1,0 +1,41 @@
+=== Exp 08c: Acoustic Metasurface MMC Extraction (Per-Region + Unbiased MSE) ===
+Loading acoustic metasurface image: real_paper.png (detected=bw)
+Grid Resolution: 158x120 | Physical Domain: [0, 1.32] x [0, 1.00]
+  + Added Comp #01 | 2D Gain:   852 px | Current IoU: 16.10%
+  + Added Comp #02 | 2D Gain:   663 px | Current IoU: 28.98%
+  + Added Comp #03 | 2D Gain:   620 px | Current IoU: 41.80%
+  + Added Comp #04 | 2D Gain:   294 px | Current IoU: 47.56%
+  + Added Comp #05 | 2D Gain:   277 px | Current IoU: 52.79%
+  + Added Comp #06 | 2D Gain:   264 px | Current IoU: 57.74%
+  + Added Comp #07 | 2D Gain:   255 px | Current IoU: 63.85%
+  + Added Comp #08 | 2D Gain:   314 px | Current IoU: 75.18%
+  + Added Comp #09 | 2D Gain:   277 px | Current IoU: 80.52%
+  + Added Comp #10 | 2D Gain:   238 px | Current IoU: 84.92%
+  + Added Comp #11 | 2D Gain:   230 px | Current IoU: 88.77%
+  + Added Comp #12 | 2D Gain:   115 px | Current IoU: 90.41%
+  + Added Comp #13 | 2D Gain:   118 px | Current IoU: 94.96%
+  + Added Comp #14 | 2D Gain:    65 px | Current IoU: 96.73%
+  + Added Comp #15 | 2D Gain:    62 px | Current IoU: 97.17%
+  + Added Comp #16 | 2D Gain:    37 px | Current IoU: 97.87%
+Stopping automatically at K=16 (remaining 2D gain < 0.4% solid area).
+  - Pruned redundant component (area=0.0005, IoU change=+0.00%)
+
+Final Result | K=15 Components | Overlap IoU: 99.33% | MSE: 0.00168
+
+Extracted [K x 5] MMC Table (x_c, y_c, a, b, theta_rad):
+[[ 6.580e-01  3.660e-01  1.460e-01  1.130e-01 -0.000e+00]
+ [ 1.440e-01  3.990e-01  1.460e-01  9.000e-02 -1.571e+00]
+ [ 1.156e+00  3.990e-01  1.460e-01  8.200e-02 -1.571e+00]
+ [ 8.680e-01  7.560e-01  7.800e-02  7.300e-02 -1.000e-03]
+ [ 4.450e-01  7.580e-01  7.300e-02  7.500e-02  1.571e+00]
+ [ 6.580e-01  9.370e-01  1.460e-01  3.700e-02 -0.000e+00]
+ [ 3.690e-01  1.770e-01  8.200e-02  7.300e-02  1.577e+00]
+ [ 6.550e-01  9.200e-02  6.000e-01  2.400e-02 -2.000e-03]
+ [ 9.390e-01  1.720e-01  8.600e-02  7.300e-02  1.560e+00]
+ [ 7.100e-02  5.110e-01  4.420e-01  1.900e-02 -1.569e+00]
+ [ 1.237e+00  5.220e-01  4.500e-01  2.000e-02 -1.573e+00]
+ [ 1.192e+00  7.570e-01  7.400e-02  4.200e-02  1.574e+00]
+ [ 1.060e-01  7.560e-01  7.400e-02  5.200e-02  1.572e+00]
+ [ 1.050e-01  9.370e-01  5.300e-02  3.600e-02  1.700e-02]
+ [ 1.194e+00  9.380e-01  4.200e-02  3.600e-02 -5.000e-03]]
+Saved figure to: mmc_metasurface_result.png
