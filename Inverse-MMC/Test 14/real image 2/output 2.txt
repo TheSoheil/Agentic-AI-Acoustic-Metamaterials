@@ -1,0 +1,37 @@
+=== Exp 08e: Acoustic Metasurface MMC Extraction (Balanced Proposal + Unbiased Polish) ===
+Loading acoustic metasurface image: real_paper.png (detected=bw)
+Grid Resolution: 158x120 | Physical Domain: [0, 1.32] x [0, 1.00]
+  + Added Comp #01 | 2D Gain:   852 px | Current IoU: 16.10%
+  + Added Comp #02 | 2D Gain:   611 px | Current IoU: 29.06%
+  + Added Comp #03 | 2D Gain:   541 px | Current IoU: 41.96%
+  + Added Comp #04 | 2D Gain:   294 px | Current IoU: 47.54%
+  + Added Comp #05 | 2D Gain:   277 px | Current IoU: 52.77%
+  + Added Comp #06 | 2D Gain:   264 px | Current IoU: 57.73%
+  + Added Comp #07 | 2D Gain:   259 px | Current IoU: 63.83%
+  + Added Comp #08 | 2D Gain:   565 px | Current IoU: 75.01%
+  + Added Comp #09 | 2D Gain:   277 px | Current IoU: 80.79%
+  + Added Comp #10 | 2D Gain:   250 px | Current IoU: 84.68%
+  + Added Comp #11 | 2D Gain:   245 px | Current IoU: 89.31%
+  + Added Comp #12 | 2D Gain:   141 px | Current IoU: 92.07%
+  + Added Comp #13 | 2D Gain:   115 px | Current IoU: 94.15%
+  + Added Comp #14 | 2D Gain:    63 px | Current IoU: 95.41%
+Skipping non-improving proposal (IoU 95.41% -> 95.17%) — stopping at K=14.
+
+Final Result | K=14 Components | Overlap IoU: 98.11% | MSE: 0.00526
+
+Extracted [K x 5] MMC Table (x_c, y_c, a, b, theta_rad):
+[[ 6.580e-01  3.660e-01  1.460e-01  1.120e-01 -0.000e+00]
+ [ 1.450e-01  3.990e-01  1.460e-01  8.900e-02 -1.572e+00]
+ [ 1.159e+00  3.990e-01  1.460e-01  8.500e-02  1.570e+00]
+ [ 8.690e-01  7.570e-01  7.800e-02  7.400e-02  1.000e-03]
+ [ 4.450e-01  7.560e-01  7.300e-02  7.300e-02  1.567e+00]
+ [ 6.580e-01  9.380e-01  1.460e-01  3.600e-02 -1.000e-03]
+ [ 3.680e-01  1.690e-01  9.000e-02  7.300e-02  1.545e+00]
+ [ 6.560e-01  9.200e-02  5.980e-01  2.300e-02 -2.000e-03]
+ [ 9.390e-01  1.720e-01  8.700e-02  7.300e-02  1.567e+00]
+ [ 7.100e-02  5.110e-01  4.400e-01  2.000e-02 -1.573e+00]
+ [ 1.237e+00  5.220e-01  4.520e-01  2.000e-02 -1.570e+00]
+ [ 1.110e-01  7.570e-01  7.400e-02  4.700e-02 -1.568e+00]
+ [ 1.198e+00  7.560e-01  7.400e-02  4.400e-02  1.567e+00]
+ [ 1.050e-01  9.370e-01  5.300e-02  3.600e-02  3.900e-02]]
+Saved figure to: mmc_metasurface_result.png
